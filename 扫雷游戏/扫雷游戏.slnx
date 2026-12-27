@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="扫雷游戏/扫雷游戏.vcxproj" Id="5263eeb1-71b3-4d64-9009-2277e2e15aff" />
+</Solution>

@@ -1,0 +1,19 @@
+# Visual Studio 缓存与个人设置
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# C/C++ 编译产物
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.log
