@@ -444,3 +444,132 @@
 //	}
 //	return 0;
 //}
+
+
+
+
+////13编写函数 int prime(int i): 当i为素数时，函数返回i，否则返回0。
+////  试用主函数调用prime函数求1~n之间所有素数的和，n在主函数中输入。
+// 
+// 
+//#include <stdio.h>
+//
+//int prime(int n)
+//{
+//    if (n == 1)
+//        return 0;
+//    for (int i = 2;i < n;i++)
+//    {
+//        if (n % i == 0)
+//            return 0;
+//    }
+//    return n;
+//}
+//
+//int main()
+//{
+//    int n = 0;
+//    scanf("%d", &n);
+//    int sum = 0;
+//    for (int i = 1;i <= n;i++)
+//        sum += prime(i);
+//    printf("%d", sum);
+//    return 0;
+//}
+
+
+
+
+////14编写一个函数void invert(int *p, int n)，他的功能是：按逆序重新放置p数组中元素的值。
+////  在main函数中属于数组元素，调用invert，输出结果。
+// 
+// 
+//#include <stdio.h>
+//
+//void invert(int* p, int n)
+//{
+//    for (int j = 0;j < n / 2;j++)
+//    {
+//        int tmp = 0;
+//        tmp = p[j];
+//        p[j] = p[n - 1 - j];
+//        p[n - 1 - j] = tmp;
+//    }
+//}
+//
+//int main()
+//{
+//    int arr[10] = { 0 };
+//    for (int i = 0;i < 10;i++)
+//        scanf("%d", &arr[i]);
+//    invert(arr, 10);
+//    for (int i = 0;i < 10;i++)
+//        printf("%d ", arr[i]);
+//    return 0;
+//}
+
+
+
+
+////15编写函数void sort(int* num, int n)，将num数组用选择排序的顺序排列。
+////  在main函数中输入数组元素，调用sort函数，输出结果。
+// 
+// 
+//#include <stdio.h>
+//
+//void sort(int* num, int n)
+//{
+//    for (int i = 0;i < n;i++)
+//        for (int j = i + 1;j < n;j++)
+//            if (num[j] < num[i])
+//            {
+//                int tmp = 0;
+//                tmp = num[i];
+//                num[i] = num[j];
+//                num[j] = tmp;
+//            }
+//}
+//
+//int main()
+//{
+//    int arr[8];
+//    for (int i = 0;i < 8;i++)
+//        scanf("%d", &arr[i]);
+//    sort(arr, 8);
+//    for (int i = 0;i < 8;i++)
+//        printf("%d ", arr[i]);
+//    return 0;
+//}
+
+
+
+
+////16编写函数int judge(int num)，判断num是否为完美数，若是返回1，否则返回0。
+////  完美数是指一个正整数等于它的因子之和（不包括自身）
+////  例如6=1+2+3，28=1+2+4+7+14。试用主函数调用judge函数求1000以内所有完美数。
+// 
+// 
+//#include <stdio.h>
+//
+//int judge(int num)
+//{
+//    int sum = 0;
+//    for (int i = 1;i < num;i++)
+//    {
+//        if (num % i == 0)
+//            sum += i;
+//    }
+//    if (sum == num)
+//        return 1;
+//    return 0;
+//}
+//
+//int main()
+//{
+//    for (int i = 1;i < 1000;i++)
+//    {
+//        if (judge(i) == 1)
+//            printf("%d ", i);
+//    }
+//    return 0;
+//}
