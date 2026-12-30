@@ -516,6 +516,7 @@
 // 
 // 
 //#include <stdio.h>
+//#include <stdlib.h>
 //
 //void sort(int* num, int n)
 //{
@@ -532,12 +533,20 @@
 //
 //int main()
 //{
-//    int arr[8];
-//    for (int i = 0;i < 8;i++)
+//    int n = 0;
+//	scanf("%d", &n);
+//    int *arr = (int*)malloc(n * sizeof(int));
+//	if (arr == NULL)
+//	{
+//		printf("Memory allocation failed\n");
+//		return 1;
+//	}
+//    for (int i = 0;i < n;i++)
 //        scanf("%d", &arr[i]);
-//    sort(arr, 8);
-//    for (int i = 0;i < 8;i++)
+//    sort(arr, n);
+//    for (int i = 0;i < n;i++)
 //        printf("%d ", arr[i]);
+//    free(arr);
 //    return 0;
 //}
 
@@ -571,5 +580,92 @@
 //        if (judge(i) == 1)
 //            printf("%d ", i);
 //    }
+//    return 0;
+//}
+
+
+
+
+////17编写函数void sort(char** str, int n)，将str数组按字典顺序排列。
+// 
+// 
+//#include <stdio.h>
+//#include <string.h>
+//void sort(char** str, int n)
+//{
+//    char* tmp;
+//    int i, j;
+//    for (i = 0; i < n - 1; i++)
+//        for (j = 0; j < n - i - 1; j++)
+//            if (strcmp(str[j], str[j + 1]) > 0)
+//                tmp = str[j], str[j] = str[j + 1], str[j + 1] = tmp;
+//}
+//void main(void)
+//{
+//    char** ps, * str[3] = { "BOOK", "COMPUTER", "CHINA" };
+//        int i;
+//    ps = str;
+//    sort(ps, 3);
+//    for (i = 0; i < 3; i++)
+//        printf("%d %s ", i + 1, str[i]);
+//}
+
+
+
+
+//////17函数fun将指定的自然数分解成质因子的连乘积，
+////    如：88 = 2×2×2×11。请根据函数功能将程序补充完整
+// 
+// 
+//void fun(int n)
+//{
+//    int i;
+//    printf("%d=", n);
+//    for (i = 2; i <= n; i++)
+//        while (n != i)
+//        {
+//            if (n % i == 0)
+//            {
+//                printf("%d*", i);
+//                n = n / i;
+//            }
+//            else
+//                break;
+//        }
+//    printf("%d", n);
+//}
+//
+//int main()
+//{
+//	int n;
+//	scanf("%d", &n);
+//	fun(n);
+//	return 0;
+//}
+
+
+
+
+////18函数mycmp实现了库函数strcmp比较两个字符串的功能。请根据函数功能将程序补充完整。
+// 
+// 
+//int mycmp(char* p1, char* p2)
+//{
+//    while (*p1 && *p2 && *p1 == *p2)
+//        p1++, p2++;
+//    return *p1 - *p2;
+//}
+//
+//int main()
+//{
+//    char str1[100], str2[100];
+//    scanf("%s %s", str1, str2);
+//    int result = mycmp(str1, str2);
+//    if (result < 0)
+//        printf("str1 < str2\n");
+//    else if (result > 0)
+//        printf("str1 > str2\n");
+//    else
+//        printf("str1 == str2\n");
 //    return 0;
 //}
